@@ -1,0 +1,1 @@
+-- Placeholder for Section 5 SQL schema and queries
