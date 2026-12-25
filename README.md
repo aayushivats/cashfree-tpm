@@ -1,12 +1,12 @@
 # Cashfree Payments - TPM 1 Portfolio & Public-Docs Teardown
 
-**Disclaimer**: Self-directed exercise based strictly on Cashfree's public sandbox documentation (`v2026-12-25`). All payment scenarios, rollout targets and SQL datasets below are synthetic; no confidential or live account data is included.
+> **Disclaimer:** Independent, self-directed study created for learning and interview preparation. Observations are summarized from publicly available Cashfree documentation (`cashfree.com/docs`, API version `v2026-12-25`) and public RBI circulars. Not affiliated with, endorsed by, or representative of Cashfree Payments. All payment scenarios, targets and SQL datasets below are synthetic; no credentials, account data or confidential employer information are included.
 
-**Aayushi Vats** · [LinkedIn](https://linkedin.com/in/aayushivats) Bangalore, India  
-Transitioning into payments Technical Programme Management following an MSc in Management, Strategy & Leadership (Distinction) at the University of Dundee. Brings software development, QA and cross-functional delivery experience coordinating engineering, QA and external backend partners using REST APIs, JSON, basic SQL and platform certification requirements (Xbox and PS5).
+**Aayushi Vats** · [LinkedIn](https://linkedin.com/in/aayushivats) · Bangalore, India  
+Transitioning into payments Technical Programme Management following an MSc in Management, Strategy & Leadership (Distinction) at the University of Dundee. Brings software development, QA and cross-functional delivery experience working with engineering, QA and external backend partners across REST APIs, JSON, basic SQL and platform certification requirements (Xbox and PS5).
 
 ### Contents
-1. [Sandbox Proof and Sequence Diagram](#sandbox-proof-and-sequence-diagram)
+1. [Public API Flow and Sequence Diagram](#public-api-flow-and-sequence-diagram)
 2. [Merchant Experience Findings and Error Copy](#merchant-experience-findings-and-error-copy)
 3. [RBI E-Mandate 2026 Rollout Plan](#rbi-e-mandate-2026-rollout-plan)
 4. [SQL Transaction and Adoption Analysis](#sql-transaction-and-adoption-analysis)
@@ -15,21 +15,21 @@ Transitioning into payments Technical Programme Management following an MSc in M
 
 ---
 
-## Sandbox Proof and Sequence Diagram
-*Coming next - Postman sandbox call, sanitized curl snippet, JSON notes and Mermaid sequence diagram.*
+## Public API Flow and Sequence Diagram
+*Next up.*
 
 ## Merchant Experience Findings and Error Copy
-*Coming next - 3 findings from Cashfree's public docs and rewritten merchant-facing error messages.*
+*To be added.*
 
 ## RBI E-Mandate 2026 Rollout Plan
-*Coming next - 1-page programme plan covering OKRs, edge cases, dependencies and phased rollout.*
+*To be added.*
 
 ## SQL Transaction and Adoption Analysis
-*Coming next - synthetic schema, reconciliation queries, output snapshot and takeaways.*
+*To be added.*
 
 ## Shipped Work Case Study
-*Coming next - NDA-safe summary of Stampede: Racing Royale (Xbox and PS5 API certification).*
+*To be added.*
 
 ## Supporting Files
-* [`sql/analysis_queries.sql`](sql/analysis_queries.sql) - schema and commented SQL queries
-* [`postman/sample_requests.json`](postman/sample_requests.json) - sanitized request/response payloads (zero credentials)
+* [`sql/analysis_queries.sql`](sql/analysis_queries.sql) - synthetic schema and commented reconciliation queries
+* [`postman/sample_requests.json`](postman/sample_requests.json) - annotated request template adapted from public `v2026-12-25` docs (placeholders only; no credentials)
